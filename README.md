@@ -49,8 +49,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=2"/>
-    <img src="assets/stack.svg?v=2" width="800" alt="Tech stack, grouped by what each tool is for. Train (ML): Python, PyTorch, TensorFlow and scikit-learn. Analyze (data): pandas, NumPy and Matplotlib. Understand (NLP): Sentence-BERT, FAISS, spaCy and Ollama. Serve (backend): FastAPI, Flask, NestJS and Express. Store (databases): MongoDB, SQLite and Firebase. Build (frontend): JavaScript, TypeScript, React and Angular. Ship (devops): Git, Docker and Linux."/>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=3"/>
+    <img src="assets/stack.svg?v=3" width="800" alt="Tech stack, grouped by what each tool is for. Train (ML): Python, PyTorch, TensorFlow and scikit-learn. Analyze (data): pandas, NumPy and Matplotlib. Understand (NLP): Sentence-BERT, FAISS, spaCy and Ollama. Serve (backend): FastAPI, Flask, NestJS, Express and Kafka. Store (databases): MongoDB, SQLite and Firebase. Build (frontend): JavaScript, TypeScript, React and Angular. Ship (devops): Git, Docker and Linux."/>
   </picture>
 </p>
 
